@@ -1,5 +1,4 @@
-body{
-    background-color: lightcyan;
-    font-family: sans-serif;
-    @media (min-width: 700px;) and (max-width: 1800px;)
+@media (min-width: 700px) and (max-width: 1800px){
+body{background-color: lightcyan;
+    font-family: sans-serif;}
 }
